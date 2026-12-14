@@ -1,0 +1,2 @@
+# The Windows launcher must keep CRLF when cloned or downloaded.
+*.bat text eol=crlf
